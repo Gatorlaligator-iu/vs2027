@@ -20,7 +20,7 @@
 | Accuracy | ERREUR : 503 Server Error: Service Temporarily Unavailable for url: https://www.accuracy. |
 | Tikehau Capital | 67 lus, 0 retenus |
 | Lazard (officiel) | 49 lus, 10 retenus |
-| FTI Consulting (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkd |
+| FTI Consulting (officiel) | 33 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 289 lus, 1 retenus |
 | Kearney (officiel) | 25 lus, 0 retenus |
