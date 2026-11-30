@@ -10,8 +10,8 @@
 | AlixPartners (officiel) | 135 lus, 0 retenus |
 | McKinsey (via iAgora) | 32 lus, 0 retenus |
 | Bain (via iAgora) | 13 lus, 0 retenus |
-| Roland Berger (officiel) | 210 lus, 6 retenus |
-| PAI Partners | 14 lus, 0 retenus |
+| Roland Berger (officiel) | 209 lus, 6 retenus |
+| PAI Partners | 12 lus, 0 retenus |
 | PJT Partners | 43 lus, 0 retenus |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
 | Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
@@ -40,5 +40,5 @@
 | Mutares (Munich, turnaround) | 23 lus, 1 retenus |
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
 | Lincoln International | 42 lus, 1 retenus |
-| Evercore (Europe) | 2 lus, 2 retenus |
+| Evercore (Europe) | 1 lus, 1 retenus |
 | KKR | 10 lus, 1 retenus |
