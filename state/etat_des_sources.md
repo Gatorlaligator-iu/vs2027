@@ -9,7 +9,7 @@
 | Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
 | AlixPartners (officiel) | 135 lus, 0 retenus |
 | McKinsey (via iAgora) | 32 lus, 0 retenus |
-| Bain (via iAgora) | 12 lus, 0 retenus |
+| Bain (via iAgora) | 13 lus, 0 retenus |
 | Roland Berger (officiel) | 209 lus, 6 retenus |
 | PAI Partners | 14 lus, 0 retenus |
 | PJT Partners | 43 lus, 0 retenus |
