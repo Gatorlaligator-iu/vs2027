@@ -19,7 +19,7 @@
 | Eight Advisory | 67 lus, 0 retenus |
 | Accuracy | 43 lus, 0 retenus |
 | Tikehau Capital | 67 lus, 0 retenus |
-| Lazard (officiel) | 49 lus, 11 retenus |
+| Lazard (officiel) | 48 lus, 11 retenus |
 | FTI Consulting (officiel) | 34 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 292 lus, 1 retenus |
@@ -33,7 +33,7 @@
 | Cinven | 1 lus, 0 retenus |
 | Simon-Kucher | 115 lus, 9 retenus |
 | Infravia | 1 lus, 1 retenus |
-| Macquarie | 2 lus, 0 retenus |
+| Macquarie | 1 lus, 0 retenus |
 | Swen Capital Partners | 9 lus, 1 retenus |
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
