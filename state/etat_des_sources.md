@@ -4,8 +4,8 @@
 |---|---|
 | Houlihan Lokey | 44 lus, 1 retenus |
 | Rothschild & Co | 13 lus, 12 retenus |
-| Rothschild & Co – Paris | 14 lus, 11 retenus |
-| Five Arrows (Rothschild) | 2 lus, 0 retenus |
+| Rothschild & Co – Paris | 15 lus, 12 retenus |
+| Five Arrows (Rothschild) | 3 lus, 1 retenus |
 | Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
 | AlixPartners (officiel) | 136 lus, 0 retenus |
 | McKinsey (via iAgora) | 35 lus, 0 retenus |
