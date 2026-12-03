@@ -2,7 +2,7 @@
 
 | Source | Résultat |
 |---|---|
-| Houlihan Lokey | ERREUR : 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wd |
+| Houlihan Lokey | 47 lus, 1 retenus |
 | Rothschild & Co | 13 lus, 12 retenus |
 | Rothschild & Co – Paris | 17 lus, 14 retenus |
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
@@ -28,7 +28,7 @@
 | Meridiam | 4 lus, 0 retenus |
 | Brookfield | 123 lus, 0 retenus |
 | Perella Weinberg | 3 lus, 0 retenus |
-| Copenhagen Infrastructure Partners | 0 lus, 0 retenus |
+| Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 17 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
 | Simon-Kucher | 113 lus, 9 retenus |
