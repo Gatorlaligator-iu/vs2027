@@ -10,7 +10,7 @@
 | AlixPartners (officiel) | 145 lus, 0 retenus |
 | McKinsey (via iAgora) | 37 lus, 0 retenus |
 | Bain (via iAgora) | 13 lus, 0 retenus |
-| Roland Berger (officiel) | 209 lus, 6 retenus |
+| Roland Berger (officiel) | 208 lus, 6 retenus |
 | PAI Partners | 12 lus, 0 retenus |
 | PJT Partners | 42 lus, 0 retenus |
 | Moelis | 24 lus, 0 retenus |
@@ -26,7 +26,7 @@
 | Kearney (officiel) | 25 lus, 0 retenus |
 | Bpifrance (officiel) | 5 lus, 0 retenus |
 | Meridiam | 4 lus, 0 retenus |
-| Brookfield | 123 lus, 0 retenus |
+| Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
 | Perella Weinberg | 3 lus, 0 retenus |
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 17 lus, 0 retenus |
