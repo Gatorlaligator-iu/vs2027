@@ -7,7 +7,7 @@
 | Rothschild & Co – Paris | 17 lus, 14 retenus |
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
 | Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
-| AlixPartners (officiel) | 139 lus, 0 retenus |
+| AlixPartners (officiel) | 140 lus, 0 retenus |
 | McKinsey (via iAgora) | 37 lus, 0 retenus |
 | Bain (via iAgora) | 13 lus, 0 retenus |
 | Roland Berger (officiel) | 210 lus, 6 retenus |
