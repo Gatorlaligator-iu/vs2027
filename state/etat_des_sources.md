@@ -22,7 +22,7 @@
 | Lazard (officiel) | 48 lus, 11 retenus |
 | FTI Consulting (officiel) | 37 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
-| BCG (officiel) | 292 lus, 1 retenus |
+| BCG (officiel) | 291 lus, 1 retenus |
 | Kearney (officiel) | 25 lus, 0 retenus |
 | Bpifrance (officiel) | 5 lus, 0 retenus |
 | Meridiam | 4 lus, 0 retenus |
