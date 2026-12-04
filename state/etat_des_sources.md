@@ -13,14 +13,14 @@
 | Roland Berger (officiel) | 208 lus, 6 retenus |
 | PAI Partners | 12 lus, 0 retenus |
 | PJT Partners | 42 lus, 0 retenus |
-| Moelis | 24 lus, 0 retenus |
-| Oliver Wyman | 100 lus, 1 retenus |
+| Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
+| Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 67 lus, 0 retenus |
 | Accuracy | 43 lus, 0 retenus |
 | Tikehau Capital | 67 lus, 0 retenus |
 | Lazard (officiel) | 48 lus, 11 retenus |
-| FTI Consulting (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkd |
+| FTI Consulting (officiel) | 37 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 292 lus, 1 retenus |
 | Kearney (officiel) | 25 lus, 0 retenus |
