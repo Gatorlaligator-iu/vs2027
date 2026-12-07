@@ -13,7 +13,7 @@
 | Roland Berger (officiel) | 207 lus, 6 retenus |
 | PAI Partners | 10 lus, 0 retenus |
 | PJT Partners | 42 lus, 0 retenus |
-| Moelis | 24 lus, 0 retenus |
+| Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
 | Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 67 lus, 0 retenus |
