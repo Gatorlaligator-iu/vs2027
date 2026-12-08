@@ -10,7 +10,7 @@
 | AlixPartners (officiel) | 146 lus, 0 retenus |
 | McKinsey (via iAgora) | 33 lus, 0 retenus |
 | Bain (via iAgora) | 13 lus, 0 retenus |
-| Roland Berger (officiel) | 207 lus, 6 retenus |
+| Roland Berger (officiel) | 206 lus, 6 retenus |
 | PAI Partners | 10 lus, 0 retenus |
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
@@ -19,16 +19,16 @@
 | Eight Advisory | 67 lus, 0 retenus |
 | Accuracy | 43 lus, 0 retenus |
 | Tikehau Capital | 67 lus, 0 retenus |
-| Lazard (officiel) | 47 lus, 10 retenus |
+| Lazard (officiel) | 46 lus, 10 retenus |
 | FTI Consulting (officiel) | 28 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
-| BCG (officiel) | 295 lus, 1 retenus |
+| BCG (officiel) | 299 lus, 1 retenus |
 | Kearney (officiel) | 25 lus, 0 retenus |
 | Bpifrance (officiel) | 5 lus, 0 retenus |
 | Meridiam | 4 lus, 0 retenus |
 | Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
 | Perella Weinberg | 3 lus, 0 retenus |
-| Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
+| Copenhagen Infrastructure Partners | 0 lus, 0 retenus |
 | EQT | 17 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
 | Simon-Kucher | 112 lus, 9 retenus |
@@ -39,6 +39,6 @@
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 26 lus, 1 retenus |
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
-| Lincoln International | 40 lus, 1 retenus |
+| Lincoln International | 41 lus, 1 retenus |
 | Evercore (Europe) | 0 lus, 0 retenus |
 | KKR | 8 lus, 0 retenus |
