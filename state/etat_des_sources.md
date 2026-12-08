@@ -35,7 +35,7 @@
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 1 lus, 0 retenus |
 | Swen Capital Partners | 11 lus, 1 retenus |
-| Intesa Sanpaolo (plan B M&A, Milan) | 10 lus, 0 retenus |
+| Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 26 lus, 1 retenus |
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
