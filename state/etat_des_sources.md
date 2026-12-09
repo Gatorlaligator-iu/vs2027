@@ -13,7 +13,7 @@
 | Roland Berger (officiel) | 214 lus, 7 retenus |
 | PAI Partners | 10 lus, 2 retenus |
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
-| Moelis | 21 lus, 0 retenus |
+| Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
 | Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 67 lus, 0 retenus |
@@ -22,11 +22,11 @@
 | Lazard (officiel) | 45 lus, 10 retenus |
 | FTI Consulting (officiel) | 27 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
-| BCG (officiel) | 300 lus, 1 retenus |
+| BCG (officiel) | 301 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 4 lus, 0 retenus |
 | Meridiam | 4 lus, 0 retenus |
-| Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
+| Brookfield | 126 lus, 0 retenus |
 | Perella Weinberg | 3 lus, 0 retenus |
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 18 lus, 0 retenus |
