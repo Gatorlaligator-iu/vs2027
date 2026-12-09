@@ -26,12 +26,12 @@
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 4 lus, 0 retenus |
 | Meridiam | 4 lus, 0 retenus |
-| Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
+| Brookfield | 125 lus, 0 retenus |
 | Perella Weinberg | 3 lus, 0 retenus |
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 18 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
-| Simon-Kucher | 107 lus, 9 retenus |
+| Simon-Kucher | 104 lus, 9 retenus |
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
 | Swen Capital Partners | 11 lus, 1 retenus |
