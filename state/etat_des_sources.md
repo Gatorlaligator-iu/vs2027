@@ -22,7 +22,7 @@
 | Lazard (officiel) | 45 lus, 10 retenus |
 | FTI Consulting (officiel) | 27 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
-| BCG (officiel) | 301 lus, 1 retenus |
+| BCG (officiel) | 300 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 4 lus, 0 retenus |
 | Meridiam | 4 lus, 0 retenus |
@@ -31,7 +31,7 @@
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 18 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
-| Simon-Kucher | 104 lus, 9 retenus |
+| Simon-Kucher | 106 lus, 9 retenus |
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
 | Swen Capital Partners | 11 lus, 1 retenus |
@@ -39,6 +39,6 @@
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 26 lus, 1 retenus |
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
-| Lincoln International | 40 lus, 1 retenus |
+| Lincoln International | 41 lus, 1 retenus |
 | Evercore (Europe) | 0 lus, 0 retenus |
-| KKR | 8 lus, 0 retenus |
+| KKR | 9 lus, 1 retenus |
