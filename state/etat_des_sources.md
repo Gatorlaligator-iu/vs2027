@@ -21,7 +21,7 @@
 | Tikehau Capital | 67 lus, 0 retenus |
 | Lazard (officiel) | 46 lus, 10 retenus |
 | FTI Consulting (officiel) | 27 lus, 3 retenus |
-| Ardian (officiel) | 53 lus, 2 retenus |
+| Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 301 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 5 lus, 0 retenus |
@@ -31,7 +31,7 @@
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 18 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
-| Simon-Kucher | 110 lus, 9 retenus |
+| Simon-Kucher | 107 lus, 9 retenus |
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
 | Swen Capital Partners | 11 lus, 1 retenus |
