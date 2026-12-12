@@ -23,7 +23,7 @@
 | FTI Consulting (officiel) | 26 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 301 lus, 1 retenus |
-| Kearney (officiel) | 0 lus, 0 retenus |
+| Kearney (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://kearney.wd504.myworkdayjobs |
 | Bpifrance (officiel) | 3 lus, 0 retenus |
 | Meridiam | 5 lus, 0 retenus |
 | Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
@@ -39,6 +39,6 @@
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 25 lus, 1 retenus |
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
-| Lincoln International | ERREUR : 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1 |
+| Lincoln International | 40 lus, 2 retenus |
 | Evercore (Europe) | 0 lus, 0 retenus |
-| KKR | ERREUR : 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1 |
+| KKR | 9 lus, 0 retenus |
