@@ -19,7 +19,7 @@
 | Eight Advisory | 67 lus, 0 retenus |
 | Accuracy | 43 lus, 0 retenus |
 | Tikehau Capital | 67 lus, 0 retenus |
-| Lazard (officiel) | 40 lus, 9 retenus |
+| Lazard (officiel) | ERREUR : 503 Server Error: Service Temporarily Unavailable for url: https://icbpjb.fa.ocs |
 | FTI Consulting (officiel) | 26 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 301 lus, 1 retenus |
@@ -34,7 +34,7 @@
 | Simon-Kucher | 111 lus, 9 retenus |
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
-| Swen Capital Partners | ERREUR : HTTPSConnectionPool(host='www.ofi-invest.com', port=443): Read timed out. (read  |
+| Swen Capital Partners | 14 lus, 1 retenus |
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 25 lus, 1 retenus |
