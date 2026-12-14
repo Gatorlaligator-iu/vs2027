@@ -8,7 +8,7 @@
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
 | Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
 | AlixPartners (officiel) | 150 lus, 0 retenus |
-| McKinsey (via iAgora) | 34 lus, 0 retenus |
+| McKinsey (via iAgora) | 33 lus, 0 retenus |
 | Bain (via iAgora) | 14 lus, 0 retenus |
 | Roland Berger (officiel) | 216 lus, 7 retenus |
 | PAI Partners | 10 lus, 2 retenus |
