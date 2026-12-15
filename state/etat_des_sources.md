@@ -10,8 +10,8 @@
 | AlixPartners (officiel) | 150 lus, 0 retenus |
 | McKinsey (via iAgora) | 33 lus, 0 retenus |
 | Bain (via iAgora) | 14 lus, 0 retenus |
-| Roland Berger (officiel) | 215 lus, 7 retenus |
-| PAI Partners | 10 lus, 2 retenus |
+| Roland Berger (officiel) | 214 lus, 7 retenus |
+| PAI Partners | 8 lus, 2 retenus |
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
 | Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
@@ -19,8 +19,8 @@
 | Eight Advisory | 67 lus, 0 retenus |
 | Accuracy | 43 lus, 0 retenus |
 | Tikehau Capital | 67 lus, 0 retenus |
-| Lazard (officiel) | 40 lus, 9 retenus |
-| FTI Consulting (officiel) | 25 lus, 3 retenus |
+| Lazard (officiel) | 39 lus, 9 retenus |
+| FTI Consulting (officiel) | 26 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 302 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
@@ -31,14 +31,14 @@
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 19 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
-| Simon-Kucher | 110 lus, 9 retenus |
+| Simon-Kucher | 108 lus, 8 retenus |
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
 | Swen Capital Partners | 14 lus, 1 retenus |
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
-| Mutares (Munich, turnaround) | 25 lus, 1 retenus |
+| Mutares (Munich, turnaround) | 26 lus, 1 retenus |
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
-| Lincoln International | 40 lus, 2 retenus |
+| Lincoln International | 38 lus, 2 retenus |
 | Evercore (Europe) | 0 lus, 0 retenus |
 | KKR | 9 lus, 0 retenus |
