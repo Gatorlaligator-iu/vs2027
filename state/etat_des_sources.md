@@ -7,7 +7,7 @@
 | Rothschild & Co – Paris | 17 lus, 14 retenus |
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
 | Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
-| AlixPartners (officiel) | 150 lus, 0 retenus |
+| AlixPartners (officiel) | 151 lus, 0 retenus |
 | McKinsey (via iAgora) | 34 lus, 0 retenus |
 | Bain (via iAgora) | 14 lus, 0 retenus |
 | Roland Berger (officiel) | 211 lus, 7 retenus |
@@ -31,7 +31,7 @@
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 22 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
-| Simon-Kucher | 113 lus, 10 retenus |
+| Simon-Kucher | 114 lus, 10 retenus |
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
 | Swen Capital Partners | 14 lus, 1 retenus |
