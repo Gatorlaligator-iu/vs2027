@@ -31,9 +31,9 @@
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 22 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
-| Simon-Kucher | 114 lus, 10 retenus |
+| Simon-Kucher | 115 lus, 10 retenus |
 | Infravia | 1 lus, 1 retenus |
-| Macquarie | 4 lus, 0 retenus |
+| Macquarie | 3 lus, 0 retenus |
 | Swen Capital Partners | 13 lus, 1 retenus |
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
