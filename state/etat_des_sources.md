@@ -7,10 +7,10 @@
 | Rothschild & Co – Paris | 17 lus, 14 retenus |
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
 | Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
-| AlixPartners (officiel) | 151 lus, 0 retenus |
+| AlixPartners (officiel) | 150 lus, 0 retenus |
 | McKinsey (via iAgora) | 34 lus, 0 retenus |
 | Bain (via iAgora) | 14 lus, 0 retenus |
-| Roland Berger (officiel) | 211 lus, 7 retenus |
+| Roland Berger (officiel) | 212 lus, 7 retenus |
 | PAI Partners | 8 lus, 2 retenus |
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
@@ -20,9 +20,9 @@
 | Accuracy | 43 lus, 0 retenus |
 | Tikehau Capital | 67 lus, 0 retenus |
 | Lazard (officiel) | 39 lus, 9 retenus |
-| FTI Consulting (officiel) | 27 lus, 3 retenus |
+| FTI Consulting (officiel) | 28 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
-| BCG (officiel) | 307 lus, 1 retenus |
+| BCG (officiel) | 308 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 3 lus, 0 retenus |
 | Meridiam | 5 lus, 0 retenus |
@@ -34,11 +34,11 @@
 | Simon-Kucher | 114 lus, 10 retenus |
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
-| Swen Capital Partners | 14 lus, 1 retenus |
+| Swen Capital Partners | 13 lus, 1 retenus |
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 25 lus, 1 retenus |
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
-| Lincoln International | 37 lus, 2 retenus |
+| Lincoln International | 36 lus, 2 retenus |
 | Evercore (Europe) | 0 lus, 0 retenus |
-| KKR | 9 lus, 0 retenus |
+| KKR | 11 lus, 0 retenus |
