@@ -21,7 +21,7 @@
 | Tikehau Capital | 67 lus, 0 retenus |
 | Lazard (officiel) | 37 lus, 8 retenus |
 | FTI Consulting (officiel) | 25 lus, 3 retenus |
-| Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
+| Ardian (officiel) | 49 lus, 3 retenus |
 | BCG (officiel) | 306 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 2 lus, 0 retenus |
