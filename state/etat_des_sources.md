@@ -6,10 +6,10 @@
 | Rothschild & Co | 13 lus, 12 retenus |
 | Rothschild & Co – Paris | 17 lus, 14 retenus |
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
-| Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
+| Alvarez & Marsal (via iAgora) | ERREUR : 502 Server Error: Bad Gateway for url: https://www.iagora.com/work/en/internship |
 | AlixPartners (officiel) | 147 lus, 0 retenus |
-| McKinsey (via iAgora) | 33 lus, 0 retenus |
-| Bain (via iAgora) | 14 lus, 0 retenus |
+| McKinsey (via iAgora) | ERREUR : 502 Server Error: Bad Gateway for url: https://www.iagora.com/work/en/internship |
+| Bain (via iAgora) | ERREUR : 502 Server Error: Bad Gateway for url: https://www.iagora.com/work/en/internship |
 | Roland Berger (officiel) | 220 lus, 7 retenus |
 | PAI Partners | 8 lus, 2 retenus |
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
@@ -18,8 +18,8 @@
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 67 lus, 0 retenus |
 | Accuracy | 43 lus, 0 retenus |
-| Tikehau Capital | 66 lus, 0 retenus |
-| Lazard (officiel) | 38 lus, 8 retenus |
+| Tikehau Capital | 67 lus, 0 retenus |
+| Lazard (officiel) | 37 lus, 8 retenus |
 | FTI Consulting (officiel) | 25 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 306 lus, 1 retenus |
