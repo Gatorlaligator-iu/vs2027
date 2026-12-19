@@ -38,7 +38,7 @@
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 25 lus, 1 retenus |
-| Aurelius (Munich, turnaround) | ERREUR : Expecting value: line 1 column 1 (char 0) |
+| Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
 | Lincoln International | 37 lus, 2 retenus |
 | Evercore (Europe) | 0 lus, 0 retenus |
 | KKR | 11 lus, 0 retenus |
