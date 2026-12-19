@@ -23,11 +23,11 @@
 | FTI Consulting (officiel) | 25 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 306 lus, 1 retenus |
-| Kearney (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://kearney.wd504.myworkdayjobs |
+| Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 2 lus, 0 retenus |
 | Meridiam | 4 lus, 0 retenus |
 | Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
-| Perella Weinberg | ERREUR : Expecting value: line 1 column 1 (char 0) |
+| Perella Weinberg | 4 lus, 0 retenus |
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 21 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
