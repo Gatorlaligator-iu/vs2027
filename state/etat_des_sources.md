@@ -12,9 +12,9 @@
 | Bain (via iAgora) | 14 lus, 0 retenus |
 | Roland Berger (officiel) | 221 lus, 7 retenus |
 | PAI Partners | 8 lus, 2 retenus |
-| PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
+| PJT Partners | ERREUR : Expecting value: line 1 column 1 (char 0) |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
-| Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
+| Oliver Wyman | ERREUR : HTTPSConnectionPool(host='mmc.wd1.myworkdayjobs.com', port=443): Read timed out. |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 0 lus, 0 retenus |
 | Accuracy | 43 lus, 0 retenus |
