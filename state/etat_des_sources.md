@@ -14,7 +14,7 @@
 | PAI Partners | 8 lus, 2 retenus |
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
-| Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
+| Oliver Wyman | ERREUR : Expecting value: line 1 column 1 (char 0) |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 0 lus, 0 retenus |
 | Accuracy | 43 lus, 0 retenus |
@@ -38,7 +38,7 @@
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 1 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 25 lus, 1 retenus |
-| Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
+| Aurelius (Munich, turnaround) | ERREUR : Expecting value: line 1 column 1 (char 0) |
 | Lincoln International | 37 lus, 2 retenus |
 | Evercore (Europe) | 0 lus, 0 retenus |
 | KKR | 11 lus, 0 retenus |
