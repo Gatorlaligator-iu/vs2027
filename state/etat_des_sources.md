@@ -14,7 +14,7 @@
 | PAI Partners | 8 lus, 2 retenus |
 | PJT Partners | 44 lus, 0 retenus |
 | Moelis | 21 lus, 0 retenus |
-| Oliver Wyman | 96 lus, 1 retenus |
+| Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 0 lus, 0 retenus |
 | Accuracy | 45 lus, 0 retenus |
