@@ -10,7 +10,7 @@
 | AlixPartners (officiel) | 148 lus, 0 retenus |
 | McKinsey (via iAgora) | 32 lus, 0 retenus |
 | Bain (via iAgora) | 13 lus, 0 retenus |
-| Roland Berger (officiel) | 221 lus, 7 retenus |
+| Roland Berger (officiel) | 220 lus, 7 retenus |
 | PAI Partners | 8 lus, 2 retenus |
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
