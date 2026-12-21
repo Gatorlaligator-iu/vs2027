@@ -41,4 +41,4 @@
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
 | Lincoln International | 38 lus, 2 retenus |
 | Evercore (Europe) | 0 lus, 0 retenus |
-| KKR | 11 lus, 0 retenus |
+| KKR | 12 lus, 0 retenus |
