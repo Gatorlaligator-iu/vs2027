@@ -2,7 +2,7 @@
 
 | Source | Résultat |
 |---|---|
-| Houlihan Lokey | 31 lus, 3 retenus |
+| Houlihan Lokey | ERREUR : 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wd |
 | Rothschild & Co | 13 lus, 12 retenus |
 | Rothschild & Co – Paris | 17 lus, 14 retenus |
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
@@ -12,12 +12,12 @@
 | Bain (via iAgora) | 13 lus, 0 retenus |
 | Roland Berger (officiel) | 220 lus, 7 retenus |
 | PAI Partners | 8 lus, 2 retenus |
-| PJT Partners | 42 lus, 0 retenus |
+| PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
 | Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 0 lus, 0 retenus |
-| Accuracy | 45 lus, 0 retenus |
+| Accuracy | ERREUR : 507 Server Error: Insufficient Storage for url: https://www.accuracy.com/careers |
 | Tikehau Capital | 67 lus, 0 retenus |
 | Lazard (officiel) | 33 lus, 8 retenus |
 | FTI Consulting (officiel) | 25 lus, 3 retenus |
