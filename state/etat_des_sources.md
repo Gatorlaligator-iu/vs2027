@@ -2,12 +2,12 @@
 
 | Source | Résultat |
 |---|---|
-| Houlihan Lokey | ERREUR : 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wd |
+| Houlihan Lokey | 32 lus, 3 retenus |
 | Rothschild & Co | 13 lus, 12 retenus |
 | Rothschild & Co – Paris | 17 lus, 14 retenus |
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
 | Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
-| AlixPartners (officiel) | 150 lus, 0 retenus |
+| AlixPartners (officiel) | 149 lus, 0 retenus |
 | McKinsey (via iAgora) | 31 lus, 2 retenus |
 | Bain (via iAgora) | 13 lus, 0 retenus |
 | Roland Berger (officiel) | 212 lus, 7 retenus |
@@ -26,7 +26,7 @@
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 2 lus, 0 retenus |
 | Meridiam | 5 lus, 0 retenus |
-| Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
+| Brookfield | 157 lus, 0 retenus |
 | Perella Weinberg | 4 lus, 0 retenus |
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 21 lus, 0 retenus |
