@@ -25,7 +25,7 @@
 | BCG (officiel) | 303 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 3 lus, 0 retenus |
-| Meridiam | 5 lus, 0 retenus |
+| Meridiam | ERREUR : 503 Server Error: Service Unavailable for url: https://meridiam.recruitee.com/ap |
 | Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
 | Perella Weinberg | 4 lus, 0 retenus |
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
