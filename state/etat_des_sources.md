@@ -8,7 +8,7 @@
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
 | Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
 | AlixPartners (officiel) | 150 lus, 0 retenus |
-| McKinsey (via iAgora) | 31 lus, 1 retenus |
+| McKinsey (via iAgora) | 31 lus, 2 retenus |
 | Bain (via iAgora) | 13 lus, 0 retenus |
 | Roland Berger (officiel) | 212 lus, 7 retenus |
 | PAI Partners | 8 lus, 2 retenus |
@@ -26,7 +26,7 @@
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 3 lus, 0 retenus |
 | Meridiam | 5 lus, 0 retenus |
-| Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
+| Brookfield | 158 lus, 0 retenus |
 | Perella Weinberg | 4 lus, 0 retenus |
 | Copenhagen Infrastructure Partners | 0 lus, 0 retenus |
 | EQT | 21 lus, 0 retenus |
