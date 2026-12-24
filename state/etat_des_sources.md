@@ -33,7 +33,7 @@
 | Cinven | 1 lus, 0 retenus |
 | Simon-Kucher | 114 lus, 10 retenus |
 | Infravia | 1 lus, 1 retenus |
-| Macquarie | 3 lus, 0 retenus |
+| Macquarie | 4 lus, 0 retenus |
 | Swen Capital Partners | 12 lus, 0 retenus |
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 0 lus, 0 retenus |
