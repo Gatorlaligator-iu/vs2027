@@ -26,7 +26,7 @@
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 2 lus, 0 retenus |
 | Meridiam | 6 lus, 0 retenus |
-| Brookfield | ERREUR : Expecting value: line 1 column 1 (char 0) |
+| Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
 | Perella Weinberg | ERREUR : Expecting value: line 1 column 1 (char 0) |
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 21 lus, 0 retenus |
