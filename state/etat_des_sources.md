@@ -13,7 +13,7 @@
 | Roland Berger (officiel) | 212 lus, 7 retenus |
 | PAI Partners | 12 lus, 6 retenus |
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
-| Moelis | 22 lus, 0 retenus |
+| Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
 | Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 0 lus, 0 retenus |
@@ -34,7 +34,7 @@
 | Simon-Kucher | 114 lus, 10 retenus |
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
-| Swen Capital Partners | ERREUR : 500 Server Error: Internal Server Error for url: https://www.ofi-invest.com/fr/c |
+| Swen Capital Partners | 12 lus, 0 retenus |
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 0 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 23 lus, 1 retenus |
