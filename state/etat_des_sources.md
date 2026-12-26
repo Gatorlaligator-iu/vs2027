@@ -14,19 +14,19 @@
 | PAI Partners | 12 lus, 6 retenus |
 | PJT Partners | ERREUR : Expecting value: line 1 column 1 (char 0) |
 | Moelis | ERREUR : Expecting value: line 1 column 1 (char 0) |
-| Oliver Wyman | ERREUR : Expecting value: line 1 column 1 (char 0) |
+| Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 0 lus, 0 retenus |
 | Accuracy | 45 lus, 0 retenus |
 | Tikehau Capital | 66 lus, 0 retenus |
-| Lazard (officiel) | 33 lus, 9 retenus |
+| Lazard (officiel) | ERREUR : 503 Server Error: Service Temporarily Unavailable for url: https://icbpjb.fa.ocs |
 | FTI Consulting (officiel) | 27 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 303 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 2 lus, 0 retenus |
 | Meridiam | 6 lus, 0 retenus |
-| Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
+| Brookfield | 151 lus, 0 retenus |
 | Perella Weinberg | ERREUR : Expecting value: line 1 column 1 (char 0) |
 | Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 21 lus, 0 retenus |
