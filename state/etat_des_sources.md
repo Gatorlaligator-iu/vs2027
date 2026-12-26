@@ -28,7 +28,7 @@
 | Meridiam | 6 lus, 0 retenus |
 | Brookfield | ERREUR : Expecting value: line 1 column 1 (char 0) |
 | Perella Weinberg | ERREUR : Expecting value: line 1 column 1 (char 0) |
-| Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
+| Copenhagen Infrastructure Partners | 0 lus, 0 retenus |
 | EQT | 21 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
 | Simon-Kucher | 114 lus, 10 retenus |
