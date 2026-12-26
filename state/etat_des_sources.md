@@ -2,7 +2,7 @@
 
 | Source | Résultat |
 |---|---|
-| Houlihan Lokey | ERREUR : 503 Server Error: Service Unavailable for url: https://hl.wd1.myworkdayjobs.com/ |
+| Houlihan Lokey | ERREUR : Expecting value: line 1 column 1 (char 0) |
 | Rothschild & Co | 13 lus, 12 retenus |
 | Rothschild & Co – Paris | 17 lus, 14 retenus |
 | Five Arrows (Rothschild) | 5 lus, 3 retenus |
@@ -12,9 +12,9 @@
 | Bain (via iAgora) | 13 lus, 0 retenus |
 | Roland Berger (officiel) | 212 lus, 7 retenus |
 | PAI Partners | 12 lus, 6 retenus |
-| PJT Partners | ERREUR : 503 Server Error: Service Unavailable for url: https://pjtpartners.wd1.myworkday |
-| Moelis | ERREUR : 503 Server Error: Service Unavailable for url: https://moelis.wd1.myworkdayjobs. |
-| Oliver Wyman | ERREUR : HTTPSConnectionPool(host='mmc.wd1.myworkdayjobs.com', port=443): Read timed out. |
+| PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
+| Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
+| Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
 | Eight Advisory | 0 lus, 0 retenus |
 | Accuracy | 45 lus, 0 retenus |
@@ -26,9 +26,9 @@
 | Kearney (officiel) | 0 lus, 0 retenus |
 | Bpifrance (officiel) | 2 lus, 0 retenus |
 | Meridiam | 6 lus, 0 retenus |
-| Brookfield | ERREUR : 503 Server Error: Service Unavailable for url: https://brookfield.wd5.myworkdayj |
-| Perella Weinberg | ERREUR : 503 Server Error: Service Unavailable for url: https://wd1.myworkdaysite.com/wda |
-| Copenhagen Infrastructure Partners | 0 lus, 0 retenus |
+| Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
+| Perella Weinberg | ERREUR : Expecting value: line 1 column 1 (char 0) |
+| Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 21 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
 | Simon-Kucher | 114 lus, 10 retenus |
