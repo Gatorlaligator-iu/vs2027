@@ -4,8 +4,8 @@
 |---|---|
 | Houlihan Lokey | ERREUR : 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wd |
 | Rothschild & Co | 13 lus, 12 retenus |
-| Rothschild & Co – Paris | 17 lus, 14 retenus |
-| Five Arrows (Rothschild) | 5 lus, 3 retenus |
+| Rothschild & Co – Paris | 18 lus, 15 retenus |
+| Five Arrows (Rothschild) | 6 lus, 4 retenus |
 | Alvarez & Marsal (via iAgora) | 12 lus, 0 retenus |
 | AlixPartners (officiel) | 148 lus, 0 retenus |
 | McKinsey (via iAgora) | 31 lus, 2 retenus |
