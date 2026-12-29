@@ -15,9 +15,9 @@
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
 | Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
-| EY (dont EY-Parthenon) | 25 lus, 0 retenus |
+| EY (dont EY-Parthenon) | ERREUR : HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with  |
 | Eight Advisory | 0 lus, 0 retenus |
-| Accuracy | ERREUR : 503 Server Error: Service Temporarily Unavailable for url: https://www.accuracy. |
+| Accuracy | 45 lus, 0 retenus |
 | Tikehau Capital | 66 lus, 0 retenus |
 | Lazard (officiel) | 32 lus, 8 retenus |
 | FTI Consulting (officiel) | 27 lus, 3 retenus |
@@ -35,7 +35,7 @@
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
 | Swen Capital Partners | 12 lus, 0 retenus |
-| Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
+| Intesa Sanpaolo (plan B M&A, Milan) | ERREUR : HTTPSConnectionPool(host='jobs.intesasanpaolo.com', port=443): Max retries excee |
 | Antin Infrastructure Partners | 0 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 23 lus, 1 retenus |
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
