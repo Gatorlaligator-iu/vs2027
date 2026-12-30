@@ -10,7 +10,7 @@
 | AlixPartners (officiel) | 148 lus, 0 retenus |
 | McKinsey (via iAgora) | 31 lus, 2 retenus |
 | Bain (via iAgora) | 13 lus, 0 retenus |
-| Roland Berger (officiel) | 212 lus, 7 retenus |
+| Roland Berger (officiel) | 210 lus, 7 retenus |
 | PAI Partners | 12 lus, 6 retenus |
 | PJT Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjo |
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
@@ -19,8 +19,8 @@
 | Eight Advisory | 0 lus, 0 retenus |
 | Accuracy | 45 lus, 0 retenus |
 | Tikehau Capital | 66 lus, 0 retenus |
-| Lazard (officiel) | 31 lus, 7 retenus |
-| FTI Consulting (officiel) | 26 lus, 3 retenus |
+| Lazard (officiel) | 30 lus, 7 retenus |
+| FTI Consulting (officiel) | 400 lus, 20 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 303 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
