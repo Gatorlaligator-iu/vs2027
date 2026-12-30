@@ -2,7 +2,7 @@
 
 | Source | Résultat |
 |---|---|
-| Houlihan Lokey | 29 lus, 3 retenus |
+| Houlihan Lokey | ERREUR : 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wd |
 | Rothschild & Co | 13 lus, 12 retenus |
 | Rothschild & Co – Paris | 18 lus, 15 retenus |
 | Five Arrows (Rothschild) | 6 lus, 4 retenus |
