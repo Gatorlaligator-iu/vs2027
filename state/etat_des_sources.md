@@ -20,7 +20,7 @@
 | Accuracy | 45 lus, 0 retenus |
 | Tikehau Capital | 66 lus, 0 retenus |
 | Lazard (officiel) | 31 lus, 7 retenus |
-| FTI Consulting (officiel) | 27 lus, 3 retenus |
+| FTI Consulting (officiel) | 26 lus, 3 retenus |
 | Ardian (officiel) | ERREUR : 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs. |
 | BCG (officiel) | 303 lus, 1 retenus |
 | Kearney (officiel) | 0 lus, 0 retenus |
@@ -34,7 +34,7 @@
 | Simon-Kucher | 111 lus, 10 retenus |
 | Infravia | 1 lus, 1 retenus |
 | Macquarie | 4 lus, 0 retenus |
-| Swen Capital Partners | 12 lus, 0 retenus |
+| Swen Capital Partners | 0 lus, 0 retenus |
 | Intesa Sanpaolo (plan B M&A, Milan) | 25 lus, 0 retenus |
 | Antin Infrastructure Partners | 0 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 23 lus, 1 retenus |
