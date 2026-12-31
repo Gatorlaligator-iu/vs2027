@@ -16,7 +16,7 @@
 | Moelis | ERREUR : 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.co |
 | Oliver Wyman | ERREUR : 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/w |
 | EY (dont EY-Parthenon) | 25 lus, 0 retenus |
-| Eight Advisory | ERREUR : HTTPSConnectionPool(host='www.8advisory.com', port=443): Read timed out. (read t |
+| Eight Advisory | 0 lus, 0 retenus |
 | Accuracy | 45 lus, 0 retenus |
 | Tikehau Capital | 66 lus, 0 retenus |
 | Lazard (officiel) | 28 lus, 5 retenus |
