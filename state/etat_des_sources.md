@@ -28,7 +28,7 @@
 | Meridiam | 6 lus, 0 retenus |
 | Brookfield | ERREUR : 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjob |
 | Perella Weinberg | 4 lus, 0 retenus |
-| Copenhagen Infrastructure Partners | 0 lus, 0 retenus |
+| Copenhagen Infrastructure Partners | ERREUR : 429 Client Error: Too Many Requests for url: https://cip.wd103.myworkdayjobs.com |
 | EQT | 22 lus, 0 retenus |
 | Cinven | 1 lus, 0 retenus |
 | Simon-Kucher | 111 lus, 10 retenus |
@@ -39,6 +39,6 @@
 | Antin Infrastructure Partners | 0 lus, 0 retenus |
 | Mutares (Munich, turnaround) | 23 lus, 1 retenus |
 | Aurelius (Munich, turnaround) | ERREUR : 429 Client Error: Too Many Requests for url: https://aureliusinvest.wd3.myworkda |
-| Lincoln International | ERREUR : 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1 |
+| Lincoln International | 36 lus, 2 retenus |
 | Evercore (Europe) | 0 lus, 0 retenus |
-| KKR | ERREUR : 429 Client Error: Too Many Requests for url: https://boards-api.greenhouse.io/v1 |
+| KKR | 12 lus, 0 retenus |
